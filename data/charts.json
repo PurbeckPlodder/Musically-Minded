@@ -52,6 +52,56 @@
                            "position":  10,
                            "title":  "What You\u0027re Proposing",
                            "artist":  "Status Quo"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "THE EARTH DIES SCREAMING/DREAM A LIE",
+                           "artist":  "UB40"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "CELEBRATION",
+                           "artist":  "KOOL AND THE GANG"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "(JUST LIKE) STARTING OVER",
+                           "artist":  "JOHN LENNON"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "THE SAME OLD SCENE",
+                           "artist":  "ROXY MUSIC"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "ACE OF SPADES",
+                           "artist":  "MOTORHEAD"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "IF YOU\u0027RE LOOKIN\u0027 FOR A WAY OUT",
+                           "artist":  "ODYSSEY"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WHEN YOU ASK ABOUT LOVE",
+                           "artist":  "MATCHBOX"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I\u0027M COMING OUT",
+                           "artist":  "DIANA ROSS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "TO CUT A LONG STORY SHORT",
+                           "artist":  "SPANDAU BALLET"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "SUDDENLY",
+                           "artist":  "OLIVIA NEWTON-JOHN AND CLIFF RICHARD"
                        }
                    ]
     },
@@ -108,6 +158,56 @@
                            "position":  10,
                            "title":  "Labelled with Love",
                            "artist":  "Squeeze"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "HAPPY BIRTHDAY",
+                           "artist":  "ALTERED IMAGES"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "I GO TO SLEEP",
+                           "artist":  "THE PRETENDERS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "BEDSITTER",
+                           "artist":  "SOFT CELL"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "WHEN YOU WERE SWEET 16",
+                           "artist":  "THE FUREYS AND DAVIE ARTHUR"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "IT\u0027S MY PARTY",
+                           "artist":  "DAVE STEWART WITH BARBARA GASKIN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "A GOOD YEAR FOR THE ROSES",
+                           "artist":  "ELVIS COSTELLO"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "AY AY AY AY MOOSEY",
+                           "artist":  "MODERN ROMANCE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "STEPPIN\u0027 OUT",
+                           "artist":  "KOOL AND THE GANG"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "WHY DO FOOLS FALL IN LOVE",
+                           "artist":  "DIANA ROSS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "HOLD ME",
+                           "artist":  "B.A. ROBERTSON AND MAGGIE BELL"
                        }
                    ]
     },
@@ -164,6 +264,56 @@
                            "position":  10,
                            "title":  "Maneater",
                            "artist":  "Daryl Hall and John Oates"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "RIO",
+                           "artist":  "DURAN DURAN"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "THE GIRL IS MINE",
+                           "artist":  "MICHAEL JACKSON AND PAUL MCCARTNEY"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "CRY BOY CRY",
+                           "artist":  "BLUE ZOO"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "WISHING (IF I HAD A PHOTOGRAPH OF YOU)",
+                           "artist":  "A FLOCK OF SEAGULLS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "STATE OF INDEPENDENCE",
+                           "artist":  "DONNA SUMMER"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "YOUTH OF TODAY",
+                           "artist":  "MUSICAL YOUTH"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "TRULY",
+                           "artist":  "LIONEL RICHIE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "DO YOU REALLY WANT TO HURT ME",
+                           "artist":  "CULTURE CLUB"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "MUSCLES",
+                           "artist":  "DIANA ROSS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "THE OTHER SIDE OF LOVE",
+                           "artist":  "YAZOO"
                        }
                    ]
     },
@@ -220,6 +370,56 @@
                            "position":  10,
                            "title":  "Thriller",
                            "artist":  "Michael Jackson"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "A SOLID BOND IN YOUR HEART",
+                           "artist":  "THE STYLE COUNCIL"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "PUSS \u0027N BOOTS",
+                           "artist":  "ADAM ANT"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "UNDERCOVER OF THE NIGHT",
+                           "artist":  "THE ROLLING STONES"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "HOLD ME NOW",
+                           "artist":  "THE THOMPSON TWINS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "RIGHT BY YOUR SIDE",
+                           "artist":  "EURYTHMICS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "LET\u0027S STAY TOGETHER",
+                           "artist":  "TINA TURNER"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "ONLY FOR LOVE",
+                           "artist":  "LIMAHL"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "KARMA CHAMELEON",
+                           "artist":  "CULTURE CLUB"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "THE SAFETY DANCE",
+                           "artist":  "MEN WITHOUT HATS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "OBLIVIOUS {1983 RE-RELEASE}",
+                           "artist":  "AZTEC CAMERA"
                        }
                    ]
     },
@@ -276,6 +476,56 @@
                            "position":  10,
                            "title":  "The Wanderer",
                            "artist":  "Status Quo"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "I\u0027M SO EXCITED",
+                           "artist":  "THE POINTER SISTERS"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "TREAT HER LIKE A LADY",
+                           "artist":  "THE TEMPTATIONS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "ALL CRIED OUT",
+                           "artist":  "ALISON MOYET"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "LET IT ALL BLOW",
+                           "artist":  "THE DAZZ BAND"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "GIMME ALL YOUR LOVIN\u0027 {1984}",
+                           "artist":  "ZZ TOP"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "LOVE\u0027S GREAT ADVENTURE",
+                           "artist":  "ULTRAVOX"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "SOMEBODY/BLASPHEMOUS RUMOURS",
+                           "artist":  "DEPECHE MODE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I WON\u0027T RUN AWAY",
+                           "artist":  "ALVIN STARDUST"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "TOO LATE FOR GOODBYES",
+                           "artist":  "JULIAN LENNON"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "ALL JOIN HANDS",
+                           "artist":  "SLADE"
                        }
                    ]
     },
@@ -332,6 +582,56 @@
                            "position":  10,
                            "title":  "Road to Nowhere",
                            "artist":  "Talking Heads"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "STAIRWAY TO HEAVEN",
+                           "artist":  "FAR CORPORATION"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "THE SHOW",
+                           "artist":  "DOUG E. FRESH AND THE GET FRESH CREW"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "TRAPPED",
+                           "artist":  "COLONEL ABRAMS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "SAY YOU, SAY ME",
+                           "artist":  "LIONEL RICHIE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "THE TASTE OF YOUR TEARS",
+                           "artist":  "KING"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "BROTHERS IN ARMS",
+                           "artist":  "DIRE STRAITS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "LOST WEEKEND",
+                           "artist":  "LLOYD COLE AND THE COMMOTIONS"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "SEE THE DAY",
+                           "artist":  "DEE C. LEE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "THAT\u0027S WHAT FRIENDS ARE FOR",
+                           "artist":  "DIONNE WARWICK AND FRIENDS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "JUST FOR MONEY",
+                           "artist":  "PAUL HARDCASTLE"
                        }
                    ]
     },
@@ -388,6 +688,56 @@
                            "position":  10,
                            "title":  "For America",
                            "artist":  "Red Box"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "FRENCH KISSIN\u0027 IN THE USA",
+                           "artist":  "DEBBIE HARRY"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "EACH TIME YOU BREAK MY HEART",
+                           "artist":  "NICK KAMEN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "GHOSTDANCING",
+                           "artist":  "SIMPLE MINDS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "BECAUSE I LOVE YOU",
+                           "artist":  "SHAKIN\u0027 STEVENS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "ALL I ASK OF YOU",
+                           "artist":  "CLIFF RICHARD AND SARAH BRIGHTMAN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "SOMETIMES",
+                           "artist":  "ERASURE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "IN THE ARMY NOW",
+                           "artist":  "STATUS QUO"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "(WAITING FOR) THE GHOST TRAIN",
+                           "artist":  "MADNESS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "SWEET LOVE",
+                           "artist":  "ANITA BAKER"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "NOTORIOUS",
+                           "artist":  "DURAN DURAN"
                        }
                    ]
     },
@@ -444,6 +794,56 @@
                            "position":  10,
                            "title":  "Barcelona",
                            "artist":  "Freddie Mercury and Montserrat Caballe"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "HERE I GO AGAIN {1987}",
+                           "artist":  "WHITESNAKE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "FAITH",
+                           "artist":  "GEORGE MICHAEL"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "LOVE IN THE FIRST DEGREE",
+                           "artist":  "BANANARAMA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "CRITICIZE",
+                           "artist":  "ALEXANDER O\u0027NEAL"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "LITTLE LIES",
+                           "artist":  "FLEETWOOD MAC"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "PAID IN FULL",
+                           "artist":  "ERIC B AND RAKIM"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "DINNER WITH GERSHWIN",
+                           "artist":  "DONNA SUMMER"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "SOME GUYS HAVE ALL THE LUCK",
+                           "artist":  "MAXI PRIEST"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "MONY MONY",
+                           "artist":  "BILLY IDOL"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "SHO\u0027 YOU RIGHT",
+                           "artist":  "BARRY WHITE"
                        }
                    ]
     },
@@ -500,6 +900,56 @@
                            "position":  10,
                            "title":  "Je Ne Sais Pas Pourquoi",
                            "artist":  "Kylie Minogue"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "GIRL YOU KNOW IT\u0027S TRUE",
+                           "artist":  "MILLI VANILLI"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SMOOTH CRIMINAL",
+                           "artist":  "MICHAEL JACKSON"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "ORINOCO FLOW",
+                           "artist":  "ENYA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "1-2-3",
+                           "artist":  "GLORIA ESTEFAN AND MIAMI SOUND MACHINE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "SHE MAKES MY DAY",
+                           "artist":  "ROBERT PALMER"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "TWO HEARTS",
+                           "artist":  "PHIL COLLINS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "TILL I LOVED YOU",
+                           "artist":  "BARBRA STREISAND AND DON JOHNSON"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "TAKE ME TO YOUR HEART",
+                           "artist":  "RICK ASTLEY"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "SAY A LITTLE PRAYER FT MAUREEN",
+                           "artist":  "BOMB THE BASS FEATURING MAUREEN"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "NATHAN JONES",
+                           "artist":  "BANANARAMA"
                        }
                    ]
     },
@@ -556,6 +1006,56 @@
                            "position":  10,
                            "title":  "Grand Piano",
                            "artist":  "Mixmaster"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "LAMBADA",
+                           "artist":  "KAOMA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "PACIFIC STATE",
+                           "artist":  "808 STATE"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "FOOL\u0027S GOLD/WHAT THE WORLD IS WAITING FOR",
+                           "artist":  "THE STONE ROSES"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "THAT\u0027S WHAT I LIKE",
+                           "artist":  "JIVE BUNNY AND THE MASTERMIXERS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "C\u0027MON AND GET MY LOVE",
+                           "artist":  "D MOB INTRODUCING CATHY DENNIS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "STREET TUFF",
+                           "artist":  "REBEL MC AND DOUBLE TROUBLE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WHATCHA GONNA DO WITH MY LOVIN\u0027",
+                           "artist":  "INNER CITY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "OUIJA BOARD, OUIJA BOARD",
+                           "artist":  "MORRISSEY"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "ROOM IN YOUR HEART",
+                           "artist":  "LIVING IN A BOX"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "COMMENT TE DIRE ADIEU",
+                           "artist":  "JIMMY SOMERVILLE WITH JUNE MILES-KINGSTON"
                        }
                    ]
     },
@@ -612,6 +1112,56 @@
                            "position":  10,
                            "title":  "Cubik/Olympic",
                            "artist":  "808 State"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "FALLING",
+                           "artist":  "JULEE CRUISE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "IT TAKES TWO",
+                           "artist":  "ROD STEWART AND TINA TURNER"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "STEP BACK IN TIME",
+                           "artist":  "KYLIE MINOGUE"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "TAKE MY BREATH AWAY {1990}",
+                           "artist":  "BERLIN"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "THERE SHE GOES {1990}",
+                           "artist":  "THE LA\u0027S"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "(WE WANT) THE SAME THING",
+                           "artist":  "BELINDA CARLISLE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "KING OF THE ROAD (EP)",
+                           "artist":  "THE PROCLAIMERS"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "TIME TO MAKE THE FLOOR BURN",
+                           "artist":  "MEGABASS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "LET\u0027S SWING AGAIN",
+                           "artist":  "JIVE BUNNY"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "I\u0027M YOUR BABY TONIGHT",
+                           "artist":  "WHITNEY HOUSTON"
                        }
                    ]
     },
@@ -668,6 +1218,56 @@
                            "position":  10,
                            "title":  "When a Man Loves a Woman",
                            "artist":  "Michael Bolton"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "FAITH (IN THE POWER OF LOVE) {1991 RE-RELEASE}",
+                           "artist":  "ROZALLA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "(EVERYTHING I DO) I DO IT FOR YOU",
+                           "artist":  "BRYAN ADAMS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "YOU TO ME ARE EVERYTHING",
+                           "artist":  "SONIA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "WAY OF THE WORLD",
+                           "artist":  "TINA TURNER"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HOLE HEARTED",
+                           "artist":  "EXTREME"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "AMERICAN PIE {1991}",
+                           "artist":  "DON MCLEAN"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "FALL AT YOUR FEET",
+                           "artist":  "CROWDED HOUSE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "IT\u0027S GRIM UP NORTH",
+                           "artist":  "JUSTIFIED ANCIENTS OF MU MU"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "WORLD IN UNION",
+                           "artist":  "KIRI TE KANAWA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "WASTED TIME",
+                           "artist":  "SKID ROW"
                        }
                    ]
     },
@@ -724,6 +1324,56 @@
                            "position":  10,
                            "title":  "Run to You",
                            "artist":  "Rage"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "THE MONTREUX EP",
+                           "artist":  "SIMPLY RED"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "YESTERDAYS",
+                           "artist":  "GUNS N\u0027 ROSES"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "SUPERMARIOLAND FT MC MARIO",
+                           "artist":  "AMBASSADORS OF FUNK"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "OUT OF SPACE/RUFF IN THE JUNGLE BIZNESS",
+                           "artist":  "THE PRODIGY"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "(TAKE A LITTLE) PIECE OF MY HEART",
+                           "artist":  "ERMA FRANKLIN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "I\u0027M GONNA GET YOU FT ANGIE BROWN",
+                           "artist":  "BIZARRE INC"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "FREE YOUR MIND/GIVING HIM SOMETHING HE CAN FEEL",
+                           "artist":  "EN VOGUE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "HELLO (TURN YOUR RADIO ON)",
+                           "artist":  "SHAKESPEARS SISTER"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "WHO NEEDS LOVE LIKE THAT",
+                           "artist":  "ERASURE"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "SLEEPING SATELLITE",
+                           "artist":  "TASMIN ARCHER"
                        }
                    ]
     },
@@ -780,6 +1430,56 @@
                            "position":  10,
                            "title":  "Long Train Runnin\u0027",
                            "artist":  "The Doobie Brothers"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "GIVE IT UP {1993 RE-RELEASE}",
+                           "artist":  "GOODMEN"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "U GOT 2 LET THE MUSIC",
+                           "artist":  "CAPPELLA"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "LET ME SHOW YOU",
+                           "artist":  "K-KLASS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "AIN\u0027T IT FUN",
+                           "artist":  "GUNS N\u0027 ROSES"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "MAXIMUM OVERDRIVE",
+                           "artist":  "2 UNLIMITED"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "AVE MARIA",
+                           "artist":  "LESLEY GARRETT AND AMANDA THOMPSON"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "FEEL LIKE MAKING LOVE",
+                           "artist":  "PAULINE HENRY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "LET HER DOWN EASY",
+                           "artist":  "TERENCE TRENT D\u0027ARBY"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "WILL YOU BE THERE (IN THE MORNING)",
+                           "artist":  "HEART"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "HIP HOP HOORAY {1993 RE-RELEASE}",
+                           "artist":  "NAUGHTY BY NATURE"
                        }
                    ]
     },
@@ -836,6 +1536,56 @@
                            "position":  10,
                            "title":  "Spin the Black Circle",
                            "artist":  "Pearl Jam"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "TRUE FAITH - 94",
+                           "artist":  "NEW ORDER"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SHE\u0027S GOT THAT VIBE",
+                           "artist":  "R KELLY"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "SATURDAY NIGHT",
+                           "artist":  "WHIGFIELD"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "YOU WANT THIS",
+                           "artist":  "JANET JACKSON"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HALF THE MAN",
+                           "artist":  "JAMIROQUAI"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "SWEETNESS",
+                           "artist":  "MICHELLE GAYLE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "PUT YOURSELF IN MY PLACE",
+                           "artist":  "KYLIE MINOGUE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "THANK YOU FOR HEARING ME",
+                           "artist":  "SINEAD O\u0027CONNOR"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "IF I ONLY KNEW",
+                           "artist":  "TOM JONES"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "ON BENDED KNEE",
+                           "artist":  "BOYZ II MEN"
                        }
                    ]
     },
@@ -886,12 +1636,62 @@
                        {
                            "position":  9,
                            "title":  "It\u0027s Oh So Quiet",
-                           "artist":  "BjÃ¶rk"
+                           "artist":  "BjÃƒÂ¶rk"
                        },
                        {
                            "position":  10,
                            "title":  "Lie to Me",
                            "artist":  "Bon Jovi"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "ITCHYCOO PARK",
+                           "artist":  "M PEOPLE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "THUNDER",
+                           "artist":  "EAST 17"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "TO THE BEAT OF THE DRUM (LA LUNA)",
+                           "artist":  "ETHICS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "I BELIEVE",
+                           "artist":  "HAPPY CLAPPERS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HOBO HUMPIN\u0027 SLOBO BABE",
+                           "artist":  "WHALE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "EXHALE (SHOOP SHOOP)",
+                           "artist":  "WHITNEY HOUSTON"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "I\u0027D LIE FOR YOU (AND THAT\u0027S THE TRUTH)",
+                           "artist":  "MEAT LOAF"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "HEAVEN FOR EVERYONE",
+                           "artist":  "QUEEN"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "GOLDENEYE",
+                           "artist":  "TINA TURNER"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "FAIRGROUND",
+                           "artist":  "SIMPLY RED"
                        }
                    ]
     },
@@ -948,6 +1748,56 @@
                            "position":  10,
                            "title":  "Milk",
                            "artist":  "Garbage featuring Tricky"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "STRANGER IN MOSCOW",
+                           "artist":  "MICHAEL JACKSON"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "WHEN I FALL IN LOVE",
+                           "artist":  "ANT \u0026 DEC"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "STAR",
+                           "artist":  "BRYAN ADAMS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "SINGLE",
+                           "artist":  "PET SHOP BOYS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "YOU\u0027RE GORGEOUS",
+                           "artist":  "BABYBIRD"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "I\u0027LL NEVER BREAK YOUR HEART",
+                           "artist":  "BACKSTREET BOYS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "CHASING RAINBOWS",
+                           "artist":  "SHED SEVEN"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "INSOMNIA",
+                           "artist":  "FAITHLESS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "I BELONG TO YOU",
+                           "artist":  "GINA G"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "WORDS",
+                           "artist":  "BOYZONE"
                        }
                    ]
     },
@@ -973,7 +1823,7 @@
                        {
                            "position":  4,
                            "title":  "Tell Him",
-                           "artist":  "Barbra Streisand and CÃ©line Dion"
+                           "artist":  "Barbra Streisand and CÃƒÂ©line Dion"
                        },
                        {
                            "position":  5,
@@ -1004,6 +1854,56 @@
                            "position":  10,
                            "title":  "Spice Up Your Life",
                            "artist":  "Spice Girls"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "CHOOSE LIFE",
+                           "artist":  "PF PROJECT FEAT EWAN MCGREGOR"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "AS LONG AS YOU LOVE ME",
+                           "artist":  "BACKSTREET BOYS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "THE MEMORY REMAINS",
+                           "artist":  "METALLICA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "EARTHBOUND",
+                           "artist":  "CONNER REEVES"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "STAY",
+                           "artist":  "SASH! FT LA TREC"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "JAMES BOND THEME",
+                           "artist":  "MOBY"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "DO YA THINK I\u0027M SEXY?",
+                           "artist":  "N-TRANCE FT ROD STEWART"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "5,6,7,8",
+                           "artist":  "STEPS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "OPEN ROAD",
+                           "artist":  "GARY BARLOW"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "TUBTHUMPING",
+                           "artist":  "CHUMBAWAMBA"
                        }
                    ]
     },
@@ -1060,6 +1960,56 @@
                            "position":  10,
                            "title":  "Another One Bites the Dust",
                            "artist":  "Queen, Wyclef Jean, Pras and Free"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "THE DOPE SHOW",
+                           "artist":  "MARILYN MANSON"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "OUTSIDE",
+                           "artist":  "GEORGE MICHAEL"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "THIS KISS",
+                           "artist":  "FAITH HILL"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "I JUST WANNA BE LOVED",
+                           "artist":  "CULTURE CLUB"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "DAYDREAMIN\u0027",
+                           "artist":  "TATYANA ALI FT WILL SMITH"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "TELL ME MA",
+                           "artist":  "SHAM ROCK"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "SWEETEST THING",
+                           "artist":  "U2"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "GUESS I WAS A FOOL",
+                           "artist":  "ANOTHER LEVEL"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "PRAY",
+                           "artist":  "TINA COUSINS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "THANK U",
+                           "artist":  "ALANIS MORISSETTE"
                        }
                    ]
     },
@@ -1116,6 +2066,56 @@
                            "position":  10,
                            "title":  "Why",
                            "artist":  "Glamma Kid"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "THE WORLD IS NOT ENOUGH",
+                           "artist":  "GARBAGE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "WHEN WE ARE TOGETHER",
+                           "artist":  "TEXAS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "WAITING FOR TONIGHT",
+                           "artist":  "JENNIFER LOPEZ"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "NO DISTANCE LEFT TO RUN",
+                           "artist":  "BLUR"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "WHAT I AM",
+                           "artist":  "TIN TIN OUT FT EMMA BUNTON"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "TURN",
+                           "artist":  "TRAVIS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "I SEE YOU BABY",
+                           "artist":  "GROOVE ARMADA FT GRAM\u0027MA FUNK"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "FLYING WITHOUT WINGS",
+                           "artist":  "WESTLIFE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "GENIE IN A BOTTLE",
+                           "artist":  "CHRISTINA AGUILERA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "BOMB DIGGY",
+                           "artist":  "ANOTHER LEVEL"
                        }
                    ]
     },
@@ -1172,6 +2172,56 @@
                            "position":  10,
                            "title":  "SHAPE OF MY HEART",
                            "artist":  "BACKSTREET BOYS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "DANCING IN THE MOONLIGHT",
+                           "artist":  "TOPLOADER"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SHE BANGS",
+                           "artist":  "RICKY MARTIN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "DON\u0027T THINK I\u0027M NOT",
+                           "artist":  "KANDI"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "ORIGINAL PRANKSTER",
+                           "artist":  "OFFSPRING"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "I\u0027M OVER YOU",
+                           "artist":  "MARTINE MCCUTCHEON"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "HOLD ME",
+                           "artist":  "SAVAGE GARDEN"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "COUNTRY GRAMMAR",
+                           "artist":  "NELLY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "DEVIL",
+                           "artist":  "666"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "I\u0027M OUTTA LOVE",
+                           "artist":  "ANASTACIA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "DON\u0027T MESS WITH MY MAN",
+                           "artist":  "LUCY PEARL"
                        }
                    ]
     },
@@ -1228,6 +2278,56 @@
                            "position":  10,
                            "title":  "HEY BABY",
                            "artist":  "DJ OTZI"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "I\u0027M REAL",
+                           "artist":  "JENNIFER LOPEZ"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "HIT \u0027EM UP STYLE (OOPS)",
+                           "artist":  "BLU CANTRELL"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "WHAT\u0027S GOING ON",
+                           "artist":  "ALL STAR TRIBUTE"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "CAN\u0027T GET YOU OUT OF MY HEAD",
+                           "artist":  "KYLIE MINOGUE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "WHAT WOULD YOU DO",
+                           "artist":  "CITY HIGH"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "BOHEMIAN LIKE YOU",
+                           "artist":  "DANDY WARHOLS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "THE MUSIC\u0027S NO GOOD WITHOUT YOU",
+                           "artist":  "CHER"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "FAMILY AFFAIR",
+                           "artist":  "MARY J BLIGE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "FIGHT MUSIC",
+                           "artist":  "D12"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "ONE NIGHT STAND",
+                           "artist":  "MIS-TEEQ"
                        }
                    ]
     },
@@ -1284,6 +2384,56 @@
                            "position":  10,
                            "title":  "THE SCIENTIST",
                            "artist":  "COLDPLAY"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "LIKE I LOVE YOU",
+                           "artist":  "JUSTIN TIMBERLAKE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "NU FLOW",
+                           "artist":  "BIG BROVAZ"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "HAPPY",
+                           "artist":  "ASHANTI"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "WORK IT",
+                           "artist":  "MISSY ELLIOTT"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "ONE LOVE",
+                           "artist":  "BLUE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "THE GAME OF LOVE",
+                           "artist":  "SANTANA FT MICHELLE BRANCH"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "OBJECTION (TANGO)",
+                           "artist":  "SHAKIRA"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "DIE ANOTHER DAY",
+                           "artist":  "MADONNA"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "PUT THE NEEDLE ON IT",
+                           "artist":  "DANNII MINOGUE"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "I LOVE ROCK \u0027N\u0027 ROLL",
+                           "artist":  "BRITNEY SPEARS"
                        }
                    ]
     },
@@ -1340,6 +2490,56 @@
                            "position":  10,
                            "title":  "FORTUNE FADED",
                            "artist":  "RED HOT CHILI PEPPERS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "TROUBLE",
+                           "artist":  "PINK"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "IF YOU COME TO ME",
+                           "artist":  "ATOMIC KITTEN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "STAND UP",
+                           "artist":  "LUDACRIS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "SURRENDER (YOUR LOVE)",
+                           "artist":  "JAVINE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "SINCE I TOLD YOU IT\u0027S OVER",
+                           "artist":  "STEREOPHONICS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "GUILTY",
+                           "artist":  "BLUE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "SUPERSTAR",
+                           "artist":  "JAMELIA"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "HOLE IN THE HEAD",
+                           "artist":  "SUGABABES"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "LOVE ME RIGHT (OH SHEILA)",
+                           "artist":  "ANGEL CITY FT LARA MCALLEN"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "STATE OF MIND",
+                           "artist":  "HOLLY VALANCE"
                        }
                    ]
     },
@@ -1396,6 +2596,56 @@
                            "position":  10,
                            "title":  "CAR WASH",
                            "artist":  "CHRISTINA AGUILERA FT MISSY"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "ASHES",
+                           "artist":  "EMBRACE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "CURTAIN FALLS",
+                           "artist":  "BLUE"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "CALL ON ME",
+                           "artist":  "ERIC PRYDZ"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "DJ/STOP",
+                           "artist":  "JAMELIA"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "MY PREROGATIVE",
+                           "artist":  "BRITNEY SPEARS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "JOLENE - LIVE UNDER BLACKPOOL LIGHTS",
+                           "artist":  "WHITE STRIPES"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "THE WEEKEND",
+                           "artist":  "MICHAEL GRAY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "THINKING OF YOU",
+                           "artist":  "PAUL WELLER"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "DREAMING",
+                           "artist":  "I DREAM FT FRANKIE \u0026 CALVIN"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "MY NECK MY BACK (LICK IT)",
+                           "artist":  "KHIA"
                        }
                    ]
     },
@@ -1452,6 +2702,56 @@
                            "position":  10,
                            "title":  "THE DENIAL TWIST",
                            "artist":  "WHITE STRIPES"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "DON\u0027T LOVE YOU NO MORE",
+                           "artist":  "CRAIG DAVID"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "DON\u0027T CHA",
+                           "artist":  "PUSSYCAT DOLLS FT BUSTA RHYMES"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "TICKET OUTTA LOSERVILLE",
+                           "artist":  "SON OF DORK"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "TRIPPING",
+                           "artist":  "ROBBIE WILLIAMS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "CAN I HAVE IT LIKE THAT",
+                           "artist":  "PHARRELL FT GWEN STEFANI"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "PUSH THE BUTTON",
+                           "artist":  "SUGABABES"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "JESUS OF SUBURBIA",
+                           "artist":  "GREEN DAY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "LIGHTERS UP",
+                           "artist":  "LIL\u0027 KIM"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "BAD DAY",
+                           "artist":  "DANIEL POWTER"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "LOVE GENERATION",
+                           "artist":  "BOB SINCLAR FT GARY NESTA PINE"
                        }
                    ]
     },
@@ -1508,6 +2808,56 @@
                            "position":  10,
                            "title":  "YEAH YEAH",
                            "artist":  "BODYROX FT LUCIANA"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "HURT",
+                           "artist":  "CHRISTINA AGUILERA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SOMETHING KINDA OOOOH",
+                           "artist":  "GIRLS ALOUD"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "WELCOME TO THE BLACK PARADE",
+                           "artist":  "MY CHEMICAL ROMANCE"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "AMERICA",
+                           "artist":  "RAZORLIGHT"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "REHAB",
+                           "artist":  "AMY WINEHOUSE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "EASY",
+                           "artist":  "SUGABABES"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "ROCK THIS PARTY (EVERYBODY DANCE NOW)",
+                           "artist":  "BOB SINCLAR \u0026 CUTEE B"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I DON\u0027T FEEL LIKE DANCIN\u0027",
+                           "artist":  "SCISSOR SISTERS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "JUMP",
+                           "artist":  "MADONNA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "THIS IS NOT REAL LOVE",
+                           "artist":  "GEORGE MICHAEL \u0026 MUTYA"
                        }
                    ]
     },
@@ -1564,6 +2914,56 @@
                            "position":  10,
                            "title":  "ABOUT YOU NOW",
                            "artist":  "SUGABABES"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "HOT STUFF (LET\u0027S DANCE)",
+                           "artist":  "CRAIG DAVID"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "UNINVITED",
+                           "artist":  "FREEMASONS FT BAILEY TZUKE"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "GIMME MORE",
+                           "artist":  "BRITNEY SPEARS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "HEARTBROKEN",
+                           "artist":  "T2 FT JODIE AYSHA"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HATE THAT I LOVE YOU",
+                           "artist":  "RIHANNA FT NE-YO"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "YOU DON\u0027T HAVE TO SAY YOU LOVE ME",
+                           "artist":  "ELVIS PRESLEY"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "NO U HANG UP/IF THAT\u0027S OK WITH YOU",
+                           "artist":  "SHAYNE WARD"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "GOODBYE MR A",
+                           "artist":  "HOOSIERS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "ROCKSTAR",
+                           "artist":  "NICKELBACK"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "LET ME THINK ABOUT IT",
+                           "artist":  "IDA CORR VS FEDDE LE GRAND"
                        }
                    ]
     },
@@ -1620,6 +3020,56 @@
                            "position":  10,
                            "title":  "FORGIVE ME",
                            "artist":  "LEONA LEWIS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "LOVE LOCKDOWN",
+                           "artist":  "KANYE WEST"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SO WHAT",
+                           "artist":  "PINK"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "SEX ON FIRE",
+                           "artist":  "KINGS OF LEON"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "IF SHE KNEW",
+                           "artist":  "LEMAR"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "ANOTHER WAY TO DIE",
+                           "artist":  "ALICIA KEYS \u0026 JACK WHITE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "DANGEROUS",
+                           "artist":  "KARDINAL OFFISHALL FT AKON"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "KEEPS GETTIN\u0027 BETTER",
+                           "artist":  "CHRISTINA AGUILERA"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "UP",
+                           "artist":  "SATURDAYS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "I HATE THIS PART",
+                           "artist":  "PUSSYCAT DOLLS"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "RIGHT NOW (NA NA NA)",
+                           "artist":  "AKON"
                        }
                    ]
     },
@@ -1676,6 +3126,56 @@
                            "position":  10,
                            "title":  "BAD BOYS",
                            "artist":  "ALEXANDRA BURKE FT FLO RIDA"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "BAD ROMANCE",
+                           "artist":  "LADY GAGA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "EMPIRE STATE OF MIND",
+                           "artist":  "JAY-Z FT ALICIA KEYS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "END CREDITS",
+                           "artist":  "CHASE \u0026 STATUS FT PLAN B"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "I GOTTA FEELING",
+                           "artist":  "BLACK EYED PEAS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HAVEN\u0027T MET YOU YET",
+                           "artist":  "MICHAEL BUBLE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "WHAT ABOUT NOW",
+                           "artist":  "WESTLIFE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "YOU KNOW ME",
+                           "artist":  "ROBBIE WILLIAMS"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "PARTY IN THE USA",
+                           "artist":  "MILEY CYRUS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "MILLION DOLLAR BILL",
+                           "artist":  "WHITNEY HOUSTON"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "JUST SAY YES",
+                           "artist":  "SNOW PATROL"
                        }
                    ]
     },
@@ -1732,6 +3232,56 @@
                            "position":  10,
                            "title":  "JUST THE WAY YOU ARE (AMAZING)",
                            "artist":  "BRUNO MARS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "MAKE YOU FEEL MY LOVE",
+                           "artist":  "ADELE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "COOLER THAN ME",
+                           "artist":  "MIKE POSNER"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "JUST A DREAM",
+                           "artist":  "NELLY"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "FORGET YOU",
+                           "artist":  "CEE LO GREEN"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "RAISE YOUR GLASS",
+                           "artist":  "PINK"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "PROMISE THIS",
+                           "artist":  "CHERYL COLE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WHAT\u0027S MY NAME",
+                           "artist":  "RIHANNA FT DRAKE"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "CHECK IT OUT",
+                           "artist":  "WILL I AM \u0026 NICKI MINAJ"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "HIGHER",
+                           "artist":  "SATURDAYS FT FLO RIDA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "MAGIC",
+                           "artist":  "BOB FT RIVERS CUOMO"
                        }
                    ]
     },
@@ -1788,6 +3338,56 @@
                            "position":  10,
                            "title":  "JAR OF HEARTS",
                            "artist":  "CHRISTINA PERRI"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "SEXY AND I KNOW IT",
+                           "artist":  "LMFAO"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "TAKE CARE",
+                           "artist":  "DRAKE FT RIHANNA"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "PARADISE",
+                           "artist":  "COLDPLAY"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "WHEREVER YOU WILL GO",
+                           "artist":  "CHARLENE SORAIA"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "MY HEART TAKES OVER",
+                           "artist":  "SATURDAYS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "WITH UR LOVE",
+                           "artist":  "CHER LLOYD FT MIKE POSNER"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "IT WILL RAIN",
+                           "artist":  "BRUNO MARS"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "MARRY THE NIGHT",
+                           "artist":  "LADY GAGA"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "VIDEO GAMES",
+                           "artist":  "LANA DEL REY"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "WHAT DO YOU TAKE ME FOR",
+                           "artist":  "PIXIE LOTT FT PUSHA T"
                        }
                    ]
     },
@@ -1844,6 +3444,56 @@
                            "position":  10,
                            "title":  "LOVE IS EASY",
                            "artist":  "MCFLY"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "SKYFALL",
+                           "artist":  "ADELE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "ONE MORE NIGHT",
+                           "artist":  "MAROON 5"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "LATCH",
+                           "artist":  "DISCLOSURE FT SAM SMITH"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "SHINE YA LIGHT",
+                           "artist":  "RITA ORA"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "GIVE ME LOVE",
+                           "artist":  "ED SHEERAN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "A THOUSAND YEARS",
+                           "artist":  "CHRISTINA PERRI"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "I FOUND YOU",
+                           "artist":  "WANTED"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "WATERFALLS",
+                           "artist":  "STOOSHE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "TIDAL WAVE",
+                           "artist":  "SUB FOCUS FT ALPINES"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "DO YOU THINK OF ME",
+                           "artist":  "MISHA B"
                        }
                    ]
     },
@@ -1900,6 +3550,56 @@
                            "position":  10,
                            "title":  "GO GENTLE",
                            "artist":  "ROBBIE WILLIAMS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "COUNTING STARS",
+                           "artist":  "ONEREPUBLIC"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "WRECKING BALL",
+                           "artist":  "MILEY CYRUS"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "THE CALL (NO NEED TO SAY GOODBYE)",
+                           "artist":  "POPPY GIRLS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "LOVED ME BACK TO LIFE",
+                           "artist":  "CELINE DION"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "ROAR",
+                           "artist":  "KATY PERRY"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "SKIP TO THE GOOD BIT",
+                           "artist":  "RIZZLE KICKS"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "AFTERGLOW",
+                           "artist":  "WILKINSON FT BECKY HILL"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "HOLD ON WE\u0027RE GOING HOME",
+                           "artist":  "DRAKE FT MAJID JORDAN"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "I SEE FIRE",
+                           "artist":  "ED SHEERAN"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "BONFIRE HEART",
+                           "artist":  "JAMES BLUNT"
                        }
                    ]
     },
@@ -1956,6 +3656,56 @@
                            "position":  10,
                            "title":  "BLANK SPACE",
                            "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "SHAKE IT OFF",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "ALL OF ME",
+                           "artist":  "JOHN LEGEND"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "BLAME",
+                           "artist":  "CALVIN HARRIS FT JOHN NEWMAN"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "STAY WITH ME",
+                           "artist":  "SAM SMITH"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "DON\u0027T TELL \u0027EM",
+                           "artist":  "JEREMIH FT YG"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "WICKED GAMES",
+                           "artist":  "PARRA FOR CUVA FT ANNA NAKLAB"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "CHANGING",
+                           "artist":  "SIGMA FT PALOMA FAITH"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I",
+                           "artist":  "KENDRICK LAMAR"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "BLAME IT ON ME",
+                           "artist":  "GEORGE EZRA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "BUDAPEST",
+                           "artist":  "GEORGE EZRA"
                        }
                    ]
     },
@@ -2012,6 +3762,56 @@
                            "position":  10,
                            "title":  "TURN THE MUSIC LOUDER (RUMBLE)",
                            "artist":  "KDA FT TINIE TEMPAH \u0026 KATY B"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "HALF THE WORLD AWAY",
+                           "artist":  "AURORA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "ON MY MIND",
+                           "artist":  "ELLIE GOULDING"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "LOVE ME LIKE YOU",
+                           "artist":  "LITTLE MIX"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "ADVENTURE OF A LIFETIME",
+                           "artist":  "COLDPLAY"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "PERFECT",
+                           "artist":  "ONE DIRECTION"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "WASN\u0027T EXPECTING THAT",
+                           "artist":  "JAMIE LAWSON"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "LAY IT ALL ON ME",
+                           "artist":  "RUDIMENTAL FT ED SHEERAN"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "LOCKED AWAY",
+                           "artist":  "R CITY FT ADAM LEVINE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "TAKE ME HOME",
+                           "artist":  "JESS GLYNNE"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "HOW DEEP IS YOUR LOVE",
+                           "artist":  "CALVIN HARRIS \u0026 DISCIPLES"
                        }
                    ]
     },
@@ -2068,6 +3868,56 @@
                            "position":  10,
                            "title":  "THE GREATEST",
                            "artist":  "SIA FT KENDRICK LAMAR"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "FAKE LOVE",
+                           "artist":  "DRAKE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "SO GOOD",
+                           "artist":  "LOUISA JOHNSON"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "SIDE TO SIDE",
+                           "artist":  "ARIANA GRANDE FT NICKI MINAJ"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "MY WAY",
+                           "artist":  "CALVIN HARRIS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "LET ME LOVE YOU",
+                           "artist":  "DJ SNAKE FT JUSTIN BIEBER"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "MERCY",
+                           "artist":  "SHAWN MENDES"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "LOVE ON ME",
+                           "artist":  "GALANTIS \u0026 HOOK N SLING"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "BY YOUR SIDE",
+                           "artist":  "JONAS BLUE FT RAYE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "AIN\u0027T MY FAULT",
+                           "artist":  "ZARA LARSSON"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "TREAT YOU BETTER",
+                           "artist":  "SHAWN MENDES"
                        }
                    ]
     },
@@ -2124,6 +3974,56 @@
                            "position":  10,
                            "title":  "FINDERS KEEPERS",
                            "artist":  "MABEL FT KOJO FUNDS"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "LONELY TOGETHER",
+                           "artist":  "AVICII FT RITA ORA"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "BLINDED BY YOUR GRACE - PT 2",
+                           "artist":  "STORMZY FT MNEK"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "HOW LONG",
+                           "artist":  "CHARLIE PUTH"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "I MISS YOU",
+                           "artist":  "CLEAN BANDIT FT JULIA MICHAELS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "WHAT LOVERS DO",
+                           "artist":  "MAROON 5 FT SZA"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "REGGAETON LENTO (REMIX)",
+                           "artist":  "CNCO \u0026 LITTLE MIX"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WOLVES",
+                           "artist":  "SELENA GOMEZ \u0026 MARSHMELLO"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "YOUNG DUMB \u0026 BROKE",
+                           "artist":  "KHALID"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "COLA",
+                           "artist":  "CAMELPHAT \u0026 ELDERBROOK"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "17",
+                           "artist":  "MK"
                        }
                    ]
     },
@@ -2180,6 +4080,56 @@
                            "position":  10,
                            "title":  "RUIN MY LIFE",
                            "artist":  "ZARA LARSSON"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "BETTER",
+                           "artist":  "KHALID"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "1999",
+                           "artist":  "CHARLI XCX FT TROYE SIVAN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "PROMISES",
+                           "artist":  "CALVIN HARRIS \u0026 SAM SMITH"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "LOVE MADE ME DO IT",
+                           "artist":  "CHERYL"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "NO STYLIST",
+                           "artist":  "FRENCH MONTANA FT DRAKE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "EMPTY SPACE",
+                           "artist":  "JAMES ARTHUR"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "BAD",
+                           "artist":  "XXXTENTACION"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "HAPPIER",
+                           "artist":  "MARSHMELLO FT BASTILLE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "BMT",
+                           "artist":  "FREDO"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "MIA",
+                           "artist":  "BAD BUNNY FT DRAKE"
                        }
                    ]
     },
@@ -2236,6 +4186,56 @@
                            "position":  10,
                            "title":  "TURN ME ON",
                            "artist":  "RITON \u0026 OLIVER HELDENS FT VULA"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "NETFLIX \u0026 CHILL",
+                           "artist":  "FREDO"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "OUTNUMBERED",
+                           "artist":  "DERMOT KENNEDY"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "PAPER CUTS",
+                           "artist":  "DAVE"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "BUSS DOWN",
+                           "artist":  "AITCH FT ZIEZIE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "HIGHEST IN THE ROOM",
+                           "artist":  "TRAVIS SCOTT"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "HOT GIRL BUMMER",
+                           "artist":  "BLACKBEAR"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "THIS IS REAL",
+                           "artist":  "JAX JONES FT ELLA HENDERSON"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "PROFESSOR X",
+                           "artist":  "DAVE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "NICE TO MEET YA",
+                           "artist":  "NIALL HORAN"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "LIGHTS UP",
+                           "artist":  "HARRY STYLES"
                        }
                    ]
     },
@@ -2292,6 +4292,56 @@
                            "position":  10,
                            "title":  "LASTING LOVER",
                            "artist":  "SIGALA \u0026 JAMES ARTHUR"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "MOOD",
+                           "artist":  "24KGOLDN FT IANN DIOR"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "HEAD \u0026 HEART",
+                           "artist":  "JOEL CORRY FT MNEK"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "GIANTS",
+                           "artist":  "DERMOT KENNEDY"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "LONELY",
+                           "artist":  "JUSTIN BIEBER \u0026 BENNY BLANCO"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "34+35",
+                           "artist":  "ARIANA GRANDE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "TRAIN WRECK",
+                           "artist":  "JAMES ARTHUR"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WONDER",
+                           "artist":  "SHAWN MENDES"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "DYNAMITE",
+                           "artist":  "BTS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "POV",
+                           "artist":  "ARIANA GRANDE"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "CONFETTI",
+                           "artist":  "LITTLE MIX"
                        }
                    ]
     },
@@ -2348,6 +4398,56 @@
                            "position":  10,
                            "title":  "COMING FOR YOU",
                            "artist":  "SWITCHOTR FT A1 \u0026 J1"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "OBSESSED WITH YOU",
+                           "artist":  "CENTRAL CEE"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "MY HEART GOES (LA DI DA)",
+                           "artist":  "BECKY HILL \u0026 TOPIC"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "TELL ME SOMETHING GOOD",
+                           "artist":  "EWAN MCVICAR"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "THATS WHAT I WANT",
+                           "artist":  "LIL NAS X"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "MY UNIVERSE",
+                           "artist":  "COLDPLAY \u0026 BTS"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "STATE OF GRACE (TAYLOR\u0027S VERSION)",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WOMAN",
+                           "artist":  "DOJA CAT"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I WISH",
+                           "artist":  "JOEL CORRY FT MABEL"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "RED (TAYLOR\u0027S VERSION)",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "BETTER DAYS",
+                           "artist":  "DERMOT KENNEDY"
                        }
                    ]
     },
@@ -2404,6 +4504,56 @@
                            "position":  10,
                            "title":  "CALM DOWN",
                            "artist":  "REMA"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "LAVENDER HAZE",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "ANOTHER LOVE",
+                           "artist":  "TOM ODELL"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "I\u0027M GOOD (BLUE)",
+                           "artist":  "DAVID GUETTA \u0026 BEBE REXHA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "SNOW ON THE BEACH",
+                           "artist":  "TAYLOR SWIFT FT LANA DEL REY"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "CELESTIAL",
+                           "artist":  "ED SHEERAN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "FORGET ME",
+                           "artist":  "LEWIS CAPALDI"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "WARM",
+                           "artist":  "K-TRAP"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "OUT OF NOWHERE",
+                           "artist":  "BUGZY MALONE \u0026 TEEDEE"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "ALL FOR YOU",
+                           "artist":  "CIAN DUCROT"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "CIRCO LOCO",
+                           "artist":  "DRAKE \u0026 21 SAVAGE"
                        }
                    ]
     },
@@ -2460,6 +4610,56 @@
                            "position":  10,
                            "title":  "NOW THAT WE DON\u0027T TALK (TAYLOR\u0027S VERSION",
                            "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "DNA (LOVING YOU)",
+                           "artist":  "BILLY GILLIES FT HANNAH BOLEYN"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "STRANGERS",
+                           "artist":  "KENYA GRACE"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "NORTHERN ATTITUDE",
+                           "artist":  "NOAH KAHAN"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "MURDASIDE",
+                           "artist":  "MAZZA L20"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "RICH BABY DADDY",
+                           "artist":  "DRAKE FT SEXYY RED \u0026 SZA"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "NICE TO MEET YOU",
+                           "artist":  "PINKPANTHERESS FT CENTRAL CEE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "ON MY LOVE",
+                           "artist":  "ZARA LARSSON \u0026 DAVID GUETTA"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I REMEMBER EVERYTHING",
+                           "artist":  "ZACH BRYAN FT KACEY MUSGRAVES"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "PAINT THE TOWN RED",
+                           "artist":  "DOJA CAT"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "AGORA HILLS",
+                           "artist":  "DOJA CAT"
                        }
                    ]
     },
@@ -2516,6 +4716,56 @@
                            "position":  10,
                            "title":  "TASTE",
                            "artist":  "SABRINA CARPENTER"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "NICE TO MEET YOU",
+                           "artist":  "MYLES SMITH"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "BIRDS OF A FEATHER",
+                           "artist":  "BILLIE EILISH"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "DIE WITH A SMILE",
+                           "artist":  "LADY GAGA \u0026 BRUNO MARS"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "DIET PEPSI",
+                           "artist":  "ADDISON RAE"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "GOOD LUCK BABE",
+                           "artist":  "CHAPPELL ROAN"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "BEAUTIFUL THINGS",
+                           "artist":  "BENSON BOONE"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "ESPRESSO",
+                           "artist":  "SABRINA CARPENTER"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "I LOVE YOU I\u0027M SORRY",
+                           "artist":  "GRACIE ABRAMS"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "DISEASE",
+                           "artist":  "LADY GAGA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "LABOUR",
+                           "artist":  "PARIS PALOMA"
                        }
                    ]
     },
@@ -2572,6 +4822,56 @@
                            "position":  10,
                            "title":  "DIE ON THIS HILL",
                            "artist":  "SIENNA SPIRO"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "A COUPLE MINUTES",
+                           "artist":  "OLIVIA DEAN"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "FU \u0026 UF",
+                           "artist":  "SKYE NEWMAN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "PHANTOM",
+                           "artist":  "ESDEEKID \u0026 RICO ACE"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "MADELINE",
+                           "artist":  "LILY ALLEN"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "TIT FOR TAT",
+                           "artist":  "TATE MCRAE"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "FOLDED",
+                           "artist":  "KEHLANI"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "CENTURY",
+                           "artist":  "ESDEEKID"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "WEST END GIRL",
+                           "artist":  "LILY ALLEN"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "DRACULA",
+                           "artist":  "TAME IMPALA"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "NO BROKE BOYS",
+                           "artist":  "DISCO LINES \u0026 TINASHE"
                        }
                    ]
     },
@@ -2628,6 +4928,56 @@
                            "position":  10,
                            "title":  "DIE ON THIS HILL",
                            "artist":  "SIENNA SPIRO"
+                       },
+                       {
+                           "position":  11,
+                           "title":  "MAN I NEED",
+                           "artist":  "OLIVIA DEAN"
+                       },
+                       {
+                           "position":  12,
+                           "title":  "ORBITER",
+                           "artist":  "NOAH KAHAN"
+                       },
+                       {
+                           "position":  13,
+                           "title":  "AIN\u0027T IN LA",
+                           "artist":  "ADELA"
+                       },
+                       {
+                           "position":  14,
+                           "title":  "JUST GIVE ME A REASON",
+                           "artist":  "PINK FT NATE RUESS"
+                       },
+                       {
+                           "position":  15,
+                           "title":  "PATIENT ZERO",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  16,
+                           "title":  "WILLING AND ABLE",
+                           "artist":  "NOAH KAHAN"
+                       },
+                       {
+                           "position":  17,
+                           "title":  "LIES",
+                           "artist":  "ZACH BRYAN FT LANA DEL REY"
+                       },
+                       {
+                           "position":  18,
+                           "title":  "DRACULA",
+                           "artist":  "TAME IMPALA"
+                       },
+                       {
+                           "position":  19,
+                           "title":  "THE FATE OF OPHELIA",
+                           "artist":  "TAYLOR SWIFT"
+                       },
+                       {
+                           "position":  20,
+                           "title":  "SIGN OF THE TIMES",
+                           "artist":  "HARRY STYLES"
                        }
                    ]
     }

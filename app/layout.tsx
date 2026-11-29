@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Chart Rewind — The UK chart music quiz",
   description:
-    "Guess UK chart hits from 1980 to 2026. Choose a preview length and see how each song ranked.",
+    "Guess the top 20 UK chart hits from 1980 to 2026, or take a decade challenge featuring the top two songs from each year.",
 };
 
 export default function RootLayout({

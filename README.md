@@ -1,6 +1,6 @@
 # Chart Rewind
 
-A Next.js music quiz built around the UK Official Singles Chart weeks that include November 21 for each year from 1980 to 2026. Each round plays an Apple Music/iTunes preview; choose a 5–30 second round length, guess the song, or skip to reveal the answer and chart position immediately.
+A Next.js quiz using the UK Official Singles Chart weeks that include November 21 for each year from 1980 to 2026. Pick a year to quiz the chart's top 20, or choose the 80s, 90s, 2000s, 2010s, or 2020s decade challenge, which plays the No. 1 and No. 2 songs from each available year. Each round plays an Apple Music/iTunes preview; choose a 5–30 second round length, use song-title suggestions while guessing, or skip to reveal the answer and chart position immediately.
 
 ## Run locally
 

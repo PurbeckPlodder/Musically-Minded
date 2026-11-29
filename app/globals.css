@@ -101,7 +101,7 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
 
 .welcome-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px 30px; padding-top: 31px; }
 .year-picker label { display: block; margin-bottom: 9px; color: #7e7b72; font: 500 9px var(--mono); letter-spacing: .12em; }
-.year-picker select { min-width: 125px; appearance: none; border: 1px solid #ded9ce; border-radius: 6px; padding: 10px 38px 10px 13px; color: var(--ink); background: #fffefa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%2379766f' stroke-width='1.5'/%3E%3C/svg%3E") right 13px center no-repeat; font: 13px var(--mono); cursor: pointer; }
+.year-picker select { min-width: 185px; appearance: none; border: 1px solid #ded9ce; border-radius: 6px; padding: 10px 38px 10px 13px; color: var(--ink); background: #fffefa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%2379766f' stroke-width='1.5'/%3E%3C/svg%3E") right 13px center no-repeat; font: 13px var(--mono); cursor: pointer; }
 .year-picker select:focus-visible, .guess-row input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid rgba(230, 93, 56, .4); outline-offset: 3px; }
 .chart-caption { margin: 10px 0 0; color: #8d897f; font-size: 10px; }
 .chart-caption strong { color: #5d5a52; font-weight: 600; }
@@ -113,7 +113,8 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
 .duration-slider:focus-visible { outline: 3px solid rgba(230, 93, 56, .4); outline-offset: 3px; }
 .duration-scale { color: #9a968c; font: 9px var(--mono); }
 .primary-button { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-width: 196px; border: 0; border-radius: 6px; padding: 13px 15px; color: white; background: var(--orange); font: 600 12px var(--body); cursor: pointer; transition: background .2s, transform .2s; box-shadow: 0 5px 12px rgba(202, 73, 43, .14); }
-.primary-button:hover { transform: translateY(-2px); background: var(--orange-dark); }
+.primary-button:hover:not(:disabled) { transform: translateY(-2px); background: var(--orange-dark); }
+.primary-button:disabled { opacity: .55; cursor: not-allowed; }
 .button-play { display: grid; width: 22px; height: 22px; place-items: center; border: 1px solid rgba(255,255,255,.36); border-radius: 50%; font-size: 8px; }
 .button-arrow { margin-left: auto; font-size: 16px; }
 .legal-note { grid-column: 1 / -1; margin: -4px 0 0; color: #a09c91; font-size: 10px; }
@@ -146,9 +147,14 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
 .guess-form { margin-top: 20px; }
 .guess-form label { display: block; margin-bottom: 8px; color: #828076; }
 .guess-row { display: flex; gap: 9px; }
-.guess-row input { min-width: 0; flex: 1; border: 1px solid #ded9ce; border-radius: 5px; padding: 12px 13px; color: var(--ink); background: #fffefa; font-size: 12px; }
+.guess-input-wrap { position: relative; min-width: 0; flex: 1; }
+.guess-row input { width: 100%; min-width: 0; border: 1px solid #ded9ce; border-radius: 5px; padding: 12px 13px; color: var(--ink); background: #fffefa; font-size: 12px; }
 .guess-row input::placeholder { color: #b4b0a7; }
 .guess-row input:disabled { color: #7f7b73; background: #f5f3ee; }
+.guess-suggestions { position: absolute; z-index: 5; top: calc(100% + 4px); right: 0; left: 0; max-height: 220px; overflow-y: auto; margin: 0; border: 1px solid #ded9ce; border-radius: 5px; padding: 4px; background: #fffefa; box-shadow: 0 8px 20px rgba(67, 55, 39, .13); list-style: none; }
+.guess-suggestion { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-radius: 3px; padding: 8px; color: var(--ink); font-size: 11px; cursor: pointer; }
+.guess-suggestion[aria-selected="true"], .guess-suggestion:hover { background: #f5f2eb; }
+.guess-suggestion small { overflow: hidden; color: #858177; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
 .submit-button, .next-button { display: flex; align-items: center; justify-content: center; gap: 12px; border: 0; border-radius: 5px; padding: 0 16px; color: white; background: var(--green); font: 600 11px var(--body); cursor: pointer; transition: background .2s; }
 .submit-button:hover:not(:disabled), .next-button:hover { background: #3e5e4d; }
 .submit-button:disabled { opacity: .53; cursor: default; }
