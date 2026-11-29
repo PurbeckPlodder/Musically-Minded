@@ -185,15 +185,15 @@ export default function Home() {
           <span>CHART REWIND</span>
         </a>
         <span className="topbar-note">A little trip through the UK charts</span>
-        <span className="decade-pill">1980 — 1999</span>
+        <span className="decade-pill">1980 — 2026</span>
       </header>
 
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> THIS DAY IN THE 80S &amp; 90S</p>
-          <h1>How well do<br />you know the <span>80s &amp; 90s?</span></h1>
+          <p className="eyebrow"><span className="eyebrow-dot" /> THIS DAY IN CHART HISTORY</p>
+          <h1>How well do<br />you know the <span>charts?</span></h1>
           <p className="hero-intro">
-            Ten UK chart hits from the week covering November 21. Choose your
+            Ten UK chart hits from the week covering November 21, from 1980 to 2026. Choose your
             clip length and name that tune before the reveal.
           </p>
           <div className="hero-meta">
@@ -214,7 +214,7 @@ export default function Home() {
           </div>
           <div className="spark spark-one">✳</div>
           <div className="spark spark-two">✳</div>
-          <div className="art-caption">SIDE A<br /><span>1980–99</span></div>
+          <div className="art-caption">SIDE A<br /><span>1980–2026</span></div>
         </div>
       </section>
 
