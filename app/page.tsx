@@ -5,7 +5,7 @@ import charts from "../data/charts.json";
 
 type Chart = (typeof charts)[number];
 type Track = Chart["tracks"][number];
-type QuizTrack = Track & { year: number; chartDate: string };
+type QuizTrack = Track & { year: number };
 type Phase = "welcome" | "playing" | "reveal" | "complete";
 type QuizSelection =
   | { type: "year"; year: number; label: string }
@@ -42,6 +42,14 @@ function normalizeGuess(value: string) {
   return value.toLocaleLowerCase("en").replace(/[^a-z0-9]/g, "");
 }
 
+function normalizeSongTitle(value: string) {
+  const titleWithoutVersion = value.replace(
+    /\s*[\(\[](?!(?:volume|vol\.?)\s*\d+)[^\)\]]*[\)\]]\s*$/i,
+    "",
+  );
+  return normalizeGuess(titleWithoutVersion);
+}
+
 function parseQuizSelection(value: string): QuizSelection {
   const [type, rawValue] = value.split(":");
   if (type === "decade") {
@@ -56,12 +64,12 @@ function parseQuizSelection(value: string): QuizSelection {
   return { type: "year", year: validYear, label: String(validYear) };
 }
 
-function formatChartWeek(chartDate: string) {
-  const weekStart = new Date(`${chartDate}T12:00:00`);
-  const weekEnd = new Date(weekStart);
-  weekEnd.setDate(weekEnd.getDate() + 6);
-  const month = weekEnd.toLocaleDateString("en-GB", { month: "long" });
-  return `${weekStart.getDate()}–${weekEnd.getDate()} ${month} ${weekEnd.getFullYear()}`;
+function formatChartDate(chartDate: string) {
+  return new Date(`${chartDate}T12:00:00`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 }
 
 async function findApplePreview(track: Track, signal: AbortSignal) {
@@ -108,25 +116,23 @@ function shuffleTracks(tracks: QuizTrack[]) {
   return shuffled;
 }
 
-function selectQuizTracks(tracks: QuizTrack[]) {
-  const rounds: QuizTrack[] = [];
+function getQuizTracks(yearCharts: Chart[]): QuizTrack[] {
+  const uniqueTracks = new Map<string, QuizTrack>();
 
-  while (rounds.length < QUIZ_LENGTH && tracks.length > 0) {
-    const shuffled = shuffleTracks(tracks);
-    const previousTrack = rounds[rounds.length - 1];
-    if (
-      previousTrack &&
-      shuffled.length > 1 &&
-      shuffled[0].year === previousTrack.year &&
-      shuffled[0].title === previousTrack.title &&
-      shuffled[0].artist === previousTrack.artist
-    ) {
-      [shuffled[0], shuffled[1]] = [shuffled[1], shuffled[0]];
+  for (const chart of yearCharts) {
+    for (const track of chart.tracks) {
+      const key = `${normalizeSongTitle(track.title)}|${normalizeGuess(track.artist)}`;
+      if (!uniqueTracks.has(key)) {
+        uniqueTracks.set(key, { ...track, year: chart.year });
+      }
     }
-    rounds.push(...shuffled.slice(0, QUIZ_LENGTH - rounds.length));
   }
 
-  return rounds;
+  return [...uniqueTracks.values()];
+}
+
+function selectQuizTracks(tracks: QuizTrack[]) {
+  return shuffleTracks(tracks).slice(0, QUIZ_LENGTH);
 }
 
 export default function Home() {
@@ -161,27 +167,24 @@ export default function Home() {
     [selection],
   );
   const quizTracks = useMemo(
-    () =>
-      selectedCharts.flatMap((item) =>
-        item.tracks
-          .filter((chartTrack) => chartTrack.position <= 10)
-          .map((chartTrack) => ({
-            ...chartTrack,
-            year: item.year,
-            chartDate: item.chartDate,
-          })),
-      ),
+    () => getQuizTracks(selectedCharts),
     [selectedCharts],
   );
-  const decadeTrackCount = selectedCharts.reduce(
-    (count, item) =>
-      count + item.tracks.filter((chartTrack) => chartTrack.position <= 10).length,
-    0,
-  );
+  const decadeTrackCount = quizTracks.length;
+  const decadeTrackCounts = useMemo(() => {
+    const counts = new Map<number, number>();
+    for (const decade of DECADES) {
+      const decadeCharts = charts.filter(
+        (item) =>
+          item.year >= decade.startYear && item.year <= decade.endYear,
+      );
+      counts.set(decade.startYear, getQuizTracks(decadeCharts).length);
+    }
+    return counts;
+  }, []);
   const chart = selectedCharts[0] ?? charts[0];
   const track = rounds[roundIndex];
-  const linkedChart =
-    (track && charts.find((item) => item.year === track.year)) ?? chart;
+  const linkedChartDate = track?.chartDate ?? chart.tracks[0]?.chartDate;
   const totalRounds = phase === "welcome" ? QUIZ_LENGTH : rounds.length;
   const progress =
     phase === "welcome" || totalRounds === 0
@@ -213,8 +216,6 @@ export default function Home() {
     setRemaining(0);
     setPhase("reveal");
   }, []);
-  const chartWeekLabel = chart ? formatChartWeek(chart.chartDate) : "";
-
   useEffect(() => {
     if (phase !== "playing") return;
     if (remaining === 0) {
@@ -266,7 +267,8 @@ export default function Home() {
     event.preventDefault();
     if (phase !== "playing" || !track || !guess.trim() || submitted) return;
 
-    const isCorrect = normalizeGuess(guess) === normalizeGuess(track.title);
+    const isCorrect =
+      normalizeSongTitle(guess) === normalizeSongTitle(track.title);
     if (isCorrect) setCorrect((score) => score + 1);
     setSubmitted(true);
   }
@@ -324,11 +326,11 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> THIS DAY IN CHART HISTORY</p>
+          <p className="eyebrow"><span className="eyebrow-dot" /> UK SINGLES CHART ARCHIVE</p>
           <h1>How well do<br />you know the <span>UK charts?</span></h1>
           <p className="hero-intro">
-            Pick a year or decade for a 20-question challenge drawn at random
-            from the UK chart Top 10 snapshots.
+            Pick a year or decade for 20 random questions from songs that
+            reached the weekly UK chart Top 10.
           </p>
           <div className="hero-meta">
             <span className="meta-icon" aria-hidden="true">♫</span>
@@ -385,25 +387,13 @@ export default function Home() {
                 >
                   {charts.map((item) => (
                     <option key={item.year} value={`year:${item.year}`}>
-                      {item.year} · Top 10
+                      {item.year} · {item.tracks.length} songs
                     </option>
                   ))}
-                  <optgroup label="Decade challenge · Top 10 from each year">
+                  <optgroup label="Decade challenge · unique songs">
                     {DECADES.map((decade) => {
-                      const trackCount = charts
-                        .filter(
-                        (item) =>
-                          item.year >= decade.startYear &&
-                          item.year <= decade.endYear,
-                        )
-                        .reduce(
-                          (count, item) =>
-                            count +
-                            item.tracks.filter(
-                              (chartTrack) => chartTrack.position <= 10,
-                            ).length,
-                          0,
-                        );
+                      const trackCount =
+                        decadeTrackCounts.get(decade.startYear) ?? 0;
                       return (
                         <option
                           key={decade.startYear}
@@ -418,15 +408,25 @@ export default function Home() {
               </div>
               <p className="chart-caption">
                 {selection.type === "year" ? (
-                  <>Top 10 in the UK Official Singles Chart week covering 21 November: <strong>{chartWeekLabel}</strong>.</>
+                  <>
+                    <strong>{quizTracks.length} unique songs</strong> reached
+                    the UK Official Singles Chart Top 10 in {selection.year}.
+                    {selection.year === charts[charts.length - 1].year && (
+                      <>
+                        {" "}The latest year is included through the chart week
+                        dated{" "}
+                        <strong>{formatChartDate(chart.throughDate)}</strong>.
+                      </>
+                    )}
+                  </>
                 ) : (
                   <>
-                    {decadeTrackCount} songs from the Top 10 snapshots for the
-                    available years in the {selection.label} UK charts.
+                    {decadeTrackCount} unique songs reached the weekly Top 10
+                    in the available years of the {selection.label} UK charts.
                   </>
                 )}
-                {" "}Each quiz has {QUIZ_LENGTH} questions; songs may repeat in a year quiz.
-                {" "}Data is one November snapshot per year, not every weekly Top 10.
+                {" "}Each quiz selects {QUIZ_LENGTH} songs at random without
+                repeats.
               </p>
               <div className="duration-setting">
                 <div className="duration-heading">
@@ -449,7 +449,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <button className="primary-button" onClick={startQuiz} disabled={quizTracks.length === 0}>
+            <button className="primary-button" onClick={startQuiz} disabled={quizTracks.length < QUIZ_LENGTH}>
               <span className="button-play" aria-hidden="true">▶</span>
               Start the quiz
               <span className="button-arrow" aria-hidden="true">↗</span>
@@ -466,7 +466,7 @@ export default function Home() {
             <div className="game-toolbar">
               <div className="chart-date-tag">
                 <span className="mini-star" aria-hidden="true">✦</span>
-                {track.year} CHART · {formatChartWeek(track.chartDate).toUpperCase()}
+                {track.year} CHART · PEAK #{track.position} · {formatChartDate(track.chartDate).toUpperCase()}
               </div>
               <div className={`timer ${remaining <= 8 ? "timer-urgent" : ""}`}>
                 <span className="timer-icon" aria-hidden="true">◷</span>
@@ -561,7 +561,7 @@ export default function Home() {
                 </button>
               </div>
               <div className="guess-foot">
-                <span>{submitted ? (normalizeGuess(guess) === normalizeGuess(track.title) ? "That's right — nice one!" : "Guess saved. The answer is coming…") : "Start typing for UK chart song suggestions. The answer reveals when the timer runs out."}</span>
+                <span>{submitted ? (normalizeSongTitle(guess) === normalizeSongTitle(track.title) ? "That's right — nice one!" : "Guess saved. The answer is coming…") : "Start typing for UK chart song suggestions. The answer reveals when the timer runs out."}</span>
                 <span className="points-note">1 point per correct song</span>
               </div>
             </form>
@@ -614,8 +614,11 @@ export default function Home() {
 
       <footer className="site-footer">
         <span>Made for people who still know the words.</span>
-        <a href={`https://www.officialcharts.com/charts/singles-chart/${linkedChart.chartDate.replace(/-/g, "")}/7501/`} target="_blank" rel="noreferrer">
+        <a href={`https://www.officialcharts.com/charts/singles-chart/${linkedChartDate?.replace(/-/g, "")}/7501/`} target="_blank" rel="noreferrer">
           UK Chart data: Official Charts Company · {track ? track.year : selection.label} ↗
+        </a>
+        <a href="https://github.com/PurbeckPlodder/Musically-Minded#data-and-rights" target="_blank" rel="noreferrer">
+          Data sources &amp; licence ↗
         </a>
       </footer>
     </main>
