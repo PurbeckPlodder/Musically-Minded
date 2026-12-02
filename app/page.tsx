@@ -36,6 +36,7 @@ type AppleSearchResponse = {
 };
 
 const DEFAULT_DURATION_SECONDS = 30;
+const QUIZ_LENGTH = 20;
 
 function normalizeGuess(value: string) {
   return value.toLocaleLowerCase("en").replace(/[^a-z0-9]/g, "");
@@ -107,6 +108,27 @@ function shuffleTracks(tracks: QuizTrack[]) {
   return shuffled;
 }
 
+function selectQuizTracks(tracks: QuizTrack[]) {
+  const rounds: QuizTrack[] = [];
+
+  while (rounds.length < QUIZ_LENGTH && tracks.length > 0) {
+    const shuffled = shuffleTracks(tracks);
+    const previousTrack = rounds[rounds.length - 1];
+    if (
+      previousTrack &&
+      shuffled.length > 1 &&
+      shuffled[0].year === previousTrack.year &&
+      shuffled[0].title === previousTrack.title &&
+      shuffled[0].artist === previousTrack.artist
+    ) {
+      [shuffled[0], shuffled[1]] = [shuffled[1], shuffled[0]];
+    }
+    rounds.push(...shuffled.slice(0, QUIZ_LENGTH - rounds.length));
+  }
+
+  return rounds;
+}
+
 export default function Home() {
   const [selectionValue, setSelectionValue] = useState("year:1984");
   const [phase, setPhase] = useState<Phase>("welcome");
@@ -142,23 +164,25 @@ export default function Home() {
     () =>
       selectedCharts.flatMap((item) =>
         item.tracks
-          .filter(
-            (chartTrack) =>
-              selection.type === "year" || chartTrack.position <= 2,
-          )
+          .filter((chartTrack) => chartTrack.position <= 10)
           .map((chartTrack) => ({
             ...chartTrack,
             year: item.year,
             chartDate: item.chartDate,
           })),
       ),
-    [selectedCharts, selection.type],
+    [selectedCharts],
+  );
+  const decadeTrackCount = selectedCharts.reduce(
+    (count, item) =>
+      count + item.tracks.filter((chartTrack) => chartTrack.position <= 10).length,
+    0,
   );
   const chart = selectedCharts[0] ?? charts[0];
   const track = rounds[roundIndex];
   const linkedChart =
     (track && charts.find((item) => item.year === track.year)) ?? chart;
-  const totalRounds = phase === "welcome" ? quizTracks.length : rounds.length;
+  const totalRounds = phase === "welcome" ? QUIZ_LENGTH : rounds.length;
   const progress =
     phase === "welcome" || totalRounds === 0
       ? 0
@@ -228,7 +252,7 @@ export default function Home() {
   }, [phase, track]);
 
   function startQuiz() {
-    setRounds(shuffleTracks(quizTracks));
+    setRounds(selectQuizTracks(quizTracks));
     setRoundIndex(0);
     setRemaining(durationSeconds);
     setGuess("");
@@ -303,9 +327,8 @@ export default function Home() {
           <p className="eyebrow"><span className="eyebrow-dot" /> THIS DAY IN CHART HISTORY</p>
           <h1>How well do<br />you know the <span>UK charts?</span></h1>
           <p className="hero-intro">
-            Pick a year for its top 20, or take on a decade with the top two
-            songs from each year. Every tune comes from the UK Official Singles
-            Chart.
+            Pick a year or decade for a 20-question challenge drawn at random
+            from the UK chart Top 10 snapshots.
           </p>
           <div className="hero-meta">
             <span className="meta-icon" aria-hidden="true">♫</span>
@@ -362,22 +385,31 @@ export default function Home() {
                 >
                   {charts.map((item) => (
                     <option key={item.year} value={`year:${item.year}`}>
-                      {item.year} · Top 20
+                      {item.year} · Top 10
                     </option>
                   ))}
-                  <optgroup label="Decade challenge · top 2 from each year">
+                  <optgroup label="Decade challenge · Top 10 from each year">
                     {DECADES.map((decade) => {
-                      const yearCount = charts.filter(
+                      const trackCount = charts
+                        .filter(
                         (item) =>
                           item.year >= decade.startYear &&
                           item.year <= decade.endYear,
-                      ).length;
+                        )
+                        .reduce(
+                          (count, item) =>
+                            count +
+                            item.tracks.filter(
+                              (chartTrack) => chartTrack.position <= 10,
+                            ).length,
+                          0,
+                        );
                       return (
                         <option
                           key={decade.startYear}
                           value={`decade:${decade.startYear}`}
                         >
-                          {decade.label} · {yearCount * 2} songs
+                          {decade.label} · {trackCount} songs
                         </option>
                       );
                     })}
@@ -386,13 +418,15 @@ export default function Home() {
               </div>
               <p className="chart-caption">
                 {selection.type === "year" ? (
-                  <>UK Official Singles Chart week covering 21 November: <strong>{chartWeekLabel}</strong></>
+                  <>Top 10 in the UK Official Singles Chart week covering 21 November: <strong>{chartWeekLabel}</strong>.</>
                 ) : (
                   <>
-                    {quizTracks.length} tracks: the No. 1 and No. 2 from each
-                    available year in the {selection.label} UK charts.
+                    {decadeTrackCount} songs from the Top 10 snapshots for the
+                    available years in the {selection.label} UK charts.
                   </>
                 )}
+                {" "}Each quiz has {QUIZ_LENGTH} questions; songs may repeat in a year quiz.
+                {" "}Data is one November snapshot per year, not every weekly Top 10.
               </p>
               <div className="duration-setting">
                 <div className="duration-heading">
